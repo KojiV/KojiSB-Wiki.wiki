@@ -54,6 +54,8 @@ The Enchant parent class is an abstract class, meaning that some parameters **MU
     * These are places that the enchant is listed coming from in the enchant guide
     * Ex: Gold Mine (1 - 5)
 * Other usable methods
+  * addExtraRequirements(String)
+    * Adds extra requirements visually to the enchant guide (actually requiring it is for you to do)
   
 ## Registering
 
