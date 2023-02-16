@@ -1,6 +1,6 @@
 Koji Skyblock overrides the default enchant system, which includes some vanilla enchants and other custom ones, this page will show you how to make and add custom ones. 
 
-### Overview
+## Overview
 
 Enchants each require a permission to use, so make sure to grant the necessary permission.
 
