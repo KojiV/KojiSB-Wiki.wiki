@@ -52,6 +52,7 @@ The Enchant parent class is an abstract class, meaning that some parameters **MU
     * These are any extra variables in the lore, located wherever %<index in list>% is
   * sources()
     * These are places that the enchant is listed coming from in the enchant guide
+    * Note that enchant table source is auto included
     * Ex: Gold Mine (1 - 5)
 * Other usable methods
   * addExtraRequirements(String)
