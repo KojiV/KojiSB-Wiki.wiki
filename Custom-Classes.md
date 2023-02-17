@@ -29,6 +29,22 @@ Each class is abstract, meaning all of them require stuff to be defined. You can
 * ArmorEquipEvent
 * FullSetEvent
 
+Any one of these will run if they're present in one of the abilities that one of the items has. The method must also have @EventHandler like normal events.
+
+Example: 
+Experience has a method called onDeath(EntityDeathEvent) that has this body:
+```
+int r = (int) random(101);
+
+int level = PClass.getPlayer(e.getEntity().getKiller()).getEnchantLevelsInHand().get(this);
+
+if (r <= 12.5 * level) {
+    e.setDroppedExp(e.getDroppedExp() * 2);
+}
+```
+
+This will only run when the item the player is holding has Experience on their weapon, and has a random chance to increase the EXP drop of an enemy.
+
 # Enchants
 
 Koji Skyblock overrides the default enchant system, which includes some vanilla enchants and other custom ones, this page will show you how to make and add custom ones. 
