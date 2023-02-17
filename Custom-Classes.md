@@ -11,7 +11,23 @@ Each class is abstract, meaning all of them require stuff to be defined. You can
 * EntityShootBowEvent
 * EntityTeleportEvent
 * FoodLevelChangeEvent
-(and more, I'll add them later)
+* ProjectileHitEntity
+* ProjectileLaunchEvent
+* PlayerInteractEvent
+* RightClickAbilityCastEvent
+* PlaceholderChangeRequest
+* PlayerToggleFlightEvent
+* PlayerToggleSneakEvent
+* PlayerJoinEvent
+* PlayerItemHeldEvent
+* PetEquipEvent
+* PetDequipEvent
+* SkyblockDamageEvent
+* ManaUseEvent
+* EnchantAddEvent
+* EnchantRemoveEvent
+* ArmorEquipEvent
+* FullSetEvent
 
 # Enchants
 
