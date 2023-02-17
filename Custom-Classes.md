@@ -29,7 +29,7 @@ Each class is abstract, meaning all of them require stuff to be defined. You can
 * ArmorEquipEvent
 * FullSetEvent
 
-Any one of these will run if they're present in one of the abilities that one of the items has. The method must also have @EventHandler like normal events.
+Any one of these will run if they're present in one of the abilities that one of the items has. The method must also have @EventHandler like normal events, and each have to be registered to their respective places. 
 
 Example: 
 Experience has a method called onDeath(EntityDeathEvent) that looks like this:
