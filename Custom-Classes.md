@@ -1,3 +1,18 @@
+# Knowledge for All 3 Classes
+
+Each class is abstract, meaning all of them require stuff to be defined. You can also add custom events to be called upon when the enchant/ability/pet ability is activated, assuming the event is one of these classes:
+
+EntityDeathEvent
+EntityDismountEvent
+EntityInteractEvent
+EntityMountEvent
+EntityPortalEnterEvent
+EntityRegainHealthEvent
+EntityShootBowEvent
+EntityTeleportEvent
+FoodLevelChangeEvent
+(and more, I'll add them later)
+
 # Enchants
 
 Koji Skyblock overrides the default enchant system, which includes some vanilla enchants and other custom ones, this page will show you how to make and add custom ones. 
