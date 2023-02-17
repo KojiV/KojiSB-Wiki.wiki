@@ -2,15 +2,15 @@
 
 Each class is abstract, meaning all of them require stuff to be defined. You can also add custom events to be called upon when the enchant/ability/pet ability is activated, assuming the event is one of these classes:
 
-EntityDeathEvent
-EntityDismountEvent
-EntityInteractEvent
-EntityMountEvent
-EntityPortalEnterEvent
-EntityRegainHealthEvent
-EntityShootBowEvent
-EntityTeleportEvent
-FoodLevelChangeEvent
+* EntityDeathEvent
+* EntityDismountEvent
+* EntityInteractEvent
+* EntityMountEvent
+* EntityPortalEnterEvent
+* EntityRegainHealthEvent
+* EntityShootBowEvent
+* EntityTeleportEvent
+* FoodLevelChangeEvent
 (and more, I'll add them later)
 
 # Enchants
