@@ -32,14 +32,17 @@ Each class is abstract, meaning all of them require stuff to be defined. You can
 Any one of these will run if they're present in one of the abilities that one of the items has. The method must also have @EventHandler like normal events.
 
 Example: 
-Experience has a method called onDeath(EntityDeathEvent) that has this body:
+Experience has a method called onDeath(EntityDeathEvent) that looks like this:
 ```
-int r = (int) random(101);
+@EventHandler
+public void onDeath(EntityDeathEvent e) {
+    int r = (int) random(101);
 
-int level = PClass.getPlayer(e.getEntity().getKiller()).getEnchantLevelsInHand().get(this);
+    int level = PClass.getPlayer(e.getEntity().getKiller()).getEnchantLevelsInHand().get(this);
 
-if (r <= 12.5 * level) {
-    e.setDroppedExp(e.getDroppedExp() * 2);
+    if (r <= 12.5 * level) {
+        e.setDroppedExp(e.getDroppedExp() * 2);
+    }
 }
 ```
 
