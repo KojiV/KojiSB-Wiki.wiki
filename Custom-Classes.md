@@ -31,6 +31,8 @@ Each class is abstract, meaning all of them require stuff to be defined. You can
 
 Any one of these will run if they're present in one of the abilities that one of the items has. The method must also have @EventHandler like normal events, and each have to be registered to their respective places. 
 
+Note that these events will only run when that event hits and that ability/enchant is equipped on the armor/item you are holding. There is no need to do extra checks as these events aren't 100% treated as normal events.
+
 Example: 
 Experience has a method called onDeath(EntityDeathEvent) that looks like this:
 ```
