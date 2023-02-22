@@ -102,7 +102,11 @@ The Enchant parent class is an abstract class, meaning that some parameters **MU
   * getConflicts()
     * This is the classes that are conflicts and unable to be added alongside this enchant
 * Normal (but still overridable) Methods
+  * addStats(int)
+    * Returns: Custom class (StatMap) that represents a HashMap<Stats, Double>
+    * This method is used to add stats like critical, health, etc. whenever the enchant is applied to an item.
   * getExtraVars(int)
+    * Returns: A list of ints that go in the lore
     * These are any extra variables in the lore, located wherever %<index in list>% is
   * sources()
     * These are places that the enchant is listed coming from in the enchant guide
