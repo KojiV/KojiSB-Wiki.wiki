@@ -21,10 +21,16 @@ id: BIG_BOY_ITEM
 ```
 Note: Gemstone arguments are present in the file but currently do nothing
 
-Here is a list of all available arguments:
+## Arguments
+
+Here is a list of all available arguments for each item:
 * name
    * This is the name of the item, and this string can include color codes
-
+* material
+   * The material of an item, with the ID being gotten from [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
+* color
+   * This only applies to leather armor, and is the color of said armor
+   * Note this is either a Bukkit color name or an integer that contains the red, green, and blue bytes in the lowest order 24 bits.
 
 # Creating Abilities with YAMLs
 
