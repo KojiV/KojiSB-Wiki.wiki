@@ -38,11 +38,15 @@ Experience has a method called onDeath(EntityDeathEvent) that looks like this:
 ```
 @EventHandler
 public void onDeath(EntityDeathEvent e) {
+    // Picks a number between 0 and 100
     int r = (int) random(101);
-
+    
+    // Gets the level of the enchant on the used item (see GenericContainer for safer usage)
     int level = PClass.getPlayer(e.getEntity().getKiller()).getEnchantLevelsInHand().get(this);
 
+    // Checks if it qualifies 
     if (r <= 12.5 * level) {
+        // Doubles the XP drop
         e.setDroppedExp(e.getDroppedExp() * 2);
     }
 }
@@ -52,7 +56,30 @@ This will only run when the item the player is holding has Experience on their w
 
 ## GenericContainer
 
-Generic Container allows you to access which item was called with the event, allowing you to actively change the item and what it would become.
+Generic Container allows you to access which item was called with the event, allowing you to actively change the item and what it would become. Because the EventHandler annotation inherently requires the parameter to be a direct inheritor of Event (and GenericContainer is not such a thing), the annotation called @GenericContainerEvent must be added to the event to properly function. Let me show you an example use of GenericContainer:
+
+```
+/**
+ * This a safer version of the Experience function example shown above
+ */
+
+@GenericContainerEvent
+public void onDeath(GenericContainer<EntityDeathEvent> container) {
+    EntityDeathEvent e = container.getEvent();
+    
+    // Picks a number between 0 and 100
+    int r = (int) random(101);
+    
+    // Gets the level of the enchant on the used item
+    int level = container.getItem().getEnchantLevel(this);
+
+    // Checks if it qualifies 
+    if (r <= 12.5 * level) {
+        // Doubles the XP drop
+        e.setDroppedExp(e.getDroppedExp() * 2);
+    }
+}
+```
 
 # Enchants
 
