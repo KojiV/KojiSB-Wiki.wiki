@@ -33,7 +33,7 @@ Any one of these will run if they're present in one of the abilities that one of
 
 Note that these events will only run when that event hits and that ability/enchant is equipped on the armor/item you are holding. There is no need to do extra checks as these events aren't 100% treated as normal events.
 
-Example: 
+## Example: 
 Experience has a method called onDeath(EntityDeathEvent) that looks like this:
 ```
 @EventHandler
@@ -49,6 +49,10 @@ public void onDeath(EntityDeathEvent e) {
 ```
 
 This will only run when the item the player is holding has Experience on their weapon, and has a random chance to increase the EXP drop of an enemy.
+
+## GenericContainer
+
+Generic Container allows you to access which item was called with the event, allowing you to actively change the item and what it would become.
 
 # Enchants
 
