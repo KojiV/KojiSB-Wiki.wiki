@@ -55,7 +55,7 @@ Here is a list of all available arguments for each item:
 * enchantGlow
   * This a boolean that represents whether the default (clean) item will have an enchant glow to it or not
 * stats
-  * These are strings that represent the stats located in the stats section of this wiki
+  * These are strings that represent the stats located in the [stats](https://github.com/KojiV/KojiSB-Wiki/wiki/Stats#file-usage) section of this wiki
   * They take doubles, meaning decimals
 * abilities
   * These are strings that represent the IDs of an ability in the abilities folder
