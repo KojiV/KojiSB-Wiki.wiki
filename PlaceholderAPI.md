@@ -28,7 +28,7 @@ Placehoder API has the ability to access KSB stats and the current pet equipped'
     * returns the pet's display name.
 Example: %ksb_crit_chance%
 
-Starting in 1.2.9, the following placeholders are available:
+Starting in 1.2.8.1, the following placeholders are available:
 * can_see_pets
   * returns the text of "Pets shown!" if the player can see pets, and "Pets hidden!" otherwise.
 * base_<insert stat>
