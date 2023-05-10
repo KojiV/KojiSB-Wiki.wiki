@@ -4,4 +4,7 @@ PClass is the KSB class that holds most relevant information regarding KSB inter
 You can get a player's PClass instance by doing PClass.getPlayer(Player). Doing new PClass(Player) will create a new instance and thus return incorrect data.
 
 ## Pets
-Pets are the first thing, and are stored in PClass under petInstance (so you can retrieve it through <PClass instance>.getPetInstance()). 
+Pets are the first thing, and are stored in PClass under petInstance (so you can retrieve it through PClass.getPlayer(Player).getPetInstance()). The PetInstance class is always initialized with the PClass, but inside can contain null values. 
+
+### Adding XP
+PetInstance extends a class called Levelable, and contains a method called addXP(double). This method returns the Pet Instance you called it from, allowing for a method chain call.
