@@ -7,4 +7,4 @@ You can get a player's PClass instance by doing PClass.getPlayer(Player). Doing 
 Pets are the first thing, and are stored in PClass under petInstance (so you can retrieve it through PClass.getPlayer(Player).getPetInstance()). The PetInstance class is always initialized with the PClass, but inside can contain null values. 
 
 ### Adding XP
-PetInstance extends a class called Levelable, and contains a method called addXP(double). This method returns the Pet Instance you called it from, allowing for a method chain call.
+PetInstance extends a class called Levelable, and contains a method called addXP(double). This method returns the Pet Instance you called it from, allowing for a method chain call. If there is no pet equipped, XP will be added to nothing, but also won't throw an error.
