@@ -75,6 +75,8 @@ In the folder for KSB, you can find multiple files and subfolders, including the
   * When adding abilities to items, use this to add it
 * mana
   * Add this to put a mana cost on a weapon (used for set costs)
+* cooldown
+  * Add this to put a required cooldown before using the ability.
 * ability-damage
   * This section is mostly used for the abilities I have implemented
   * send-message
@@ -98,10 +100,25 @@ In the folder for KSB, you can find multiple files and subfolders, including the
 * variables
   * Each thing here needs to define a default
   * When the name is mentioned in the lore surrounded by %, the lore replaces the key with the default, then using CustomItem class in KSB, you can change the placeholder to what you want
+
 Example:
 ```
+name: 'hyperBeam'
+mana: 200
+cooldown: 60
+display-name: 
+  text: '&6Ability: Hyper Beam &e&lRIGHT CLICK'
+  message: 'Hyper Beam'
+  display: true
+header: '&aSuper Special Abilities:'
+lore:
+  - '&7Create a hyper beam that fires'
+  - '&a30 &7blocks in front of you,'
+  - '&7damaging anyone caught'
+  - '&7between. %damage%'
 variables
   # When %damage% is used in lore, instead initially "hey wassup" will show up instead
   damage:
     default: 'hey wassup'
 ```
+
