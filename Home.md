@@ -3,7 +3,7 @@
 Here you can find everything you'll need to use this API successfully.
 
 * Basics
-  * Making ability YAML file
+  * [Making ability YAML file](https://github.com/KojiV/KojiSB-Wiki/wiki/Custom-Items#creating-abilities-with-yamls)
   * Adding Java API to Project
 * Java API
   * Editing KSB items
