@@ -31,7 +31,7 @@ Then add the actual dependency to the file. Note that this dependency uses the l
 <dependency>
   <groupId>com.github.KojiV</groupId>
   <artifactId>KojiSkyblock</artifactId>
-  <version>1.2.9.1</version>
+  <version>1.2.9.2</version>
   <scope>provided</scope>
 </dependency>
 ```
@@ -39,6 +39,6 @@ Then add the actual dependency to the file. Note that this dependency uses the l
 **For Gradle:**
 ```gradle
 dependencies {
-  implementation("com.github.KojiV:KojiSkyblock:1.2.9.1") { isTransitive = false }
+  implementation("com.github.KojiV:KojiSkyblock:1.2.9.2") { isTransitive = false }
 }
 ```
