@@ -1,4 +1,4 @@
-### [Home](https://github.com/KojiV/KojiSB-Wiki/wiki)
+#### [Home](https://github.com/KojiV/KojiSB-Wiki/wiki)
 ### Plugin Overview
 > #### 1. ⠀[Stats](https://github.com/KojiV/KojiSB-Wiki/wiki/Stats)
 > #### 2. ⠀[Custom Items](https://github.com/KojiV/KojiSB-Wiki/wiki/Custom-Items)
