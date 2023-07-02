@@ -148,5 +148,79 @@ The Enchant parent class is an abstract class, meaning that some parameters **MU
     * Adds extra requirements visually to the enchant guide (actually requiring it is for you to do)
   
 ## Registering
+In your onEnable() method, do koji.skyblock.item.enchants.Enchant#registerEnchants(Enchant...) with your enchant(s) in the parameter
 
-In your onEnable() method, do koji.skyblock.items.enchants.Enchant#registerEnchants(Enchant...) with your enchant(s) in the parameter
+# Abilities
+Abilities can be added to weapons and armor, and can implement things with them. Abilities have two classes that can be used, one that uses YAML, one that doesn't.
+
+## Overwrite Ability
+Abilities that use the YAML function but still have custom implementation class use koji.skyblock.item.abitity.OverwriteAbility, and can be implemented as so:
+
+YAML Implementation:
+```
+name: 'example'
+display-name: 
+  text: '&6Full Set Bonus: Example'
+  display: true
+lore:
+  - '&7This is an example.'
+  - '&7That's all there is.'
+```
+
+Code Implementation:
+```
+OverwriteAbility example = new OverwriteAbility(CustomItem.getAbility("example")) {
+    @EventHandler
+    public void onFullSet(FullSetEvent e) {
+        e.getPlayer().sendMessage("Hi, you got a full set of example ability!")
+    }
+}
+```
+
+## Ability
+Alternatively, you can implement it by implementing the Ability abstract class, the example ability would be made as so:
+
+```
+CustomItem.registerAbility("example", new Ability() {
+    @Override
+    public String getIdentifier() {
+        return "example";
+    }
+
+    @Override
+    public String getDisplayName() {
+        return "Example";
+    }
+
+    @Override
+    public List<String> getLoreDefault() {
+        return Arrays.asList(
+            ChatColor.GRAY + "This is an example.",
+            ChatColor.GRAY + "That's all there is."
+        );
+    }
+
+    @Override
+    public double getManaCost(Player p) {
+        return 0;
+    }
+
+    @Override
+    public String getFooter() {
+        return null;
+    }
+
+    @Override
+    public File getAbilityFile() {
+        return null;
+    }
+
+    @Override
+    public HashMap<String, String> getPlaceholderDefaults() {
+        return null;
+    }
+});
+```
+
+## Registering
+In your onEnable() method, do koji.skyblock.item.CustomItem#registerAbility(String, Ability) with the identifier and the ability in the parameter
