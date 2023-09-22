@@ -10,5 +10,5 @@ Here you can find everything you'll need to use this API successfully.
   * Editing KSB items
   * Custom classes
     * [Enchant](https://github.com/KojiV/KojiSB-Wiki/wiki/Custom-Classes#enchants)
-    * Ability
+    * [Ability](https://github.com/KojiV/KojiSB-Wiki/wiki/Custom-Classes#abilities)
     * Pet Ability
